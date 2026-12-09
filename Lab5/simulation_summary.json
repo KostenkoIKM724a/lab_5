@@ -1,0 +1,64 @@
+{
+  "lab": 5,
+  "variant": 9,
+  "steps": 73,
+  "sensors": 7,
+  "settings": {
+    "base_temperature": 19.5,
+    "base_humidity": 48,
+    "base_pressure": 101300,
+    "start": "2026-11-01T00:00",
+    "end": "2026-11-02T00:00",
+    "frequency_per_hour": 3
+  },
+  "central_hub": {
+    "readings_total": 511,
+    "temperature_avg": 19.48,
+    "temperature_min": 13.7,
+    "temperature_max": 26.2
+  },
+  "sensor_files": [
+    {
+      "id": "b3e93319",
+      "name": "LivingRoom",
+      "type": "StandardClimateSensor",
+      "path": "sensor_data/sensor_b3e93319.csv"
+    },
+    {
+      "id": "13de89d5",
+      "name": "Kitchen",
+      "type": "SmartAlertSensor",
+      "path": "sensor_data/sensor_13de89d5.csv"
+    },
+    {
+      "id": "b175c953",
+      "name": "Bedroom",
+      "type": "StandardClimateSensor",
+      "path": "sensor_data/sensor_b175c953.csv"
+    },
+    {
+      "id": "1554f178",
+      "name": "Balcony",
+      "type": "SmartAlertSensor",
+      "path": "sensor_data/sensor_1554f178.csv"
+    },
+    {
+      "id": "bec4a7a5",
+      "name": "Garage",
+      "type": "StandardClimateSensor",
+      "path": "sensor_data/sensor_bec4a7a5.csv"
+    },
+    {
+      "id": "63e87961",
+      "name": "Greenhouse",
+      "type": "SmartAlertSensor",
+      "path": "sensor_data/sensor_63e87961.csv"
+    },
+    {
+      "id": "ab17be47",
+      "name": "Attic",
+      "type": "StandardClimateSensor",
+      "path": "sensor_data/sensor_ab17be47.csv"
+    }
+  ]
+}

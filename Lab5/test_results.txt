@@ -1,0 +1,33 @@
+test_context_delete_removes_only_clicked_row (test_lab_05.GuiVariant9Tests.test_context_delete_removes_only_clicked_row) ... ok
+test_context_edit_addresses_target_row (test_lab_05.GuiVariant9Tests.test_context_edit_addresses_target_row) ... ok
+test_context_info_shows_clicked_sensor (test_lab_05.GuiVariant9Tests.test_context_info_shows_clicked_sensor) ... ok
+test_edit_dialog_is_modal_and_prefilled (test_lab_05.GuiVariant9Tests.test_edit_dialog_is_modal_and_prefilled) ... ok
+test_full_simulation_creates_511_csv_readings_and_hub_stats (test_lab_05.GuiVariant9Tests.test_full_simulation_creates_511_csv_readings_and_hub_stats) ... ok
+test_invalid_frequency_rejected (test_lab_05.GuiVariant9Tests.test_invalid_frequency_rejected) ... ok
+test_invalid_sensor_coordinates_rejected (test_lab_05.GuiVariant9Tests.test_invalid_sensor_coordinates_rejected) ... ok
+test_rightclick_chooses_row_under_pointer_not_old_selection (test_lab_05.GuiVariant9Tests.test_rightclick_chooses_row_under_pointer_not_old_selection) ... ok
+test_variant9_has_7_sensors_and_3_smart (test_lab_05.GuiVariant9Tests.test_variant9_has_7_sensors_and_3_smart) ... ok
+test_empty_hub_rejected (test_lab_04.SensorTests.test_empty_hub_rejected) ... ok
+test_hub_temperature_summary (test_lab_04.SensorTests.test_hub_temperature_summary) ... ok
+test_observer_notified_on_every_read (test_lab_04.SensorTests.test_observer_notified_on_every_read) ... ok
+test_simulation_sends_every_measurement_to_hub (test_lab_04.SensorTests.test_simulation_sends_every_measurement_to_hub) ... ok
+test_singleton (test_lab_04.SensorTests.test_singleton) ... ok
+test_smart_sensor_alert_and_hub (test_lab_04.SensorTests.test_smart_sensor_alert_and_hub) ... ok
+test_standard_sensor_has_no_alert_column (test_lab_04.SensorTests.test_standard_sensor_has_no_alert_column) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.515s
+
+OK
+
+Запуск симуляції...
+Симуляція завершена. Виконано 73 кроків.
+
+Підсумок CentralHub (Observer):
+Отримано повідомлень: 511
+Середня температура: 19.48 °C
+Мінімальна температура: 13.7 °C
+Максимальна температура: 26.2 °C
+
+Запуск симуляції...
+Симуляція завершена. Виконано 4 кроків.
